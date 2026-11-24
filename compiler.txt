@@ -1,0 +1,1 @@
+gcc main.c menu/menu.c jogo/jogo.c usuario/usuario.c utils/utils.c -o projeto

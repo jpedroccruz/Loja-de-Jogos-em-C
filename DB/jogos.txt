@@ -1,0 +1,10 @@
+0;DIEGO;Super Mario Bros;Plataforma;A clássica aventura de Mario para salvar o Reino dos Cogumelos;Nintendo;13/09/1985;120.00;8
+1;DIEGO;Sonic the Hedgehog;Plataforma;Corra em alta velocidade com o ouriço azul contra o Dr. Robotnik;Sega;23/06/1991;110.00;5
+2;DIEGO;The Legend of Zelda;Aventura;Explore Hyrule e enfrente perigos para salvar a princesa Zelda;Nintendo;21/02/1986;130.00;7
+3;DIEGO;Pac-Man;Arcade;Colete pontos enquanto foge dos fantasmas em um labirinto viciante;Namco;22/05/1980;90.00;12
+4;DIEGO;Tetris;Puzzle;Gire e encaixe blocos para completar linhas e ganhar pontos;Alexey Pajitnov;06/06/1984;80.00;9
+5;DIEGO;Street Fighter II;Luta;Lute com guerreiros de todo o mundo em batalhas épicas;Capcom;06/03/1991;100.00;4
+6;ALICIAZM;Doom;FPS;Enfrente demônios em Marte em um dos jogos mais icônicos de tiro;id Software;10/12/1993;95.00;6
+7;ALICIAZM;Pokémon Red;RPG;Capture e treine Pokémon para se tornar um mestre na região de Kanto;Game Freak;27/02/1996;140.00;5
+8;ALICIAZM;Final Fantasy VII;RPG;Lidere Cloud contra a Shinra em uma jornada épica por justiça;Square;31/01/1997;150.00;3
+9;ALICIAZM;Metal Gear Solid;Ação;Infiltre-se em bases inimigas com Solid Snake em uma missão tensa;Konami;03/09/1998;125.00;4
